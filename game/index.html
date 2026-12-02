@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON PASAR: Night Market Panic — Twin-Stick Wave Shooter</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0518; }
+  body { display: grid; place-items: center; }
+  #game {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Neon Pasar: Night Market Panic, a twin-stick wave shooter in a neon night market. Move with WASD, aim with the mouse, hold click to fire, Shift to dash through bullets for graze points, E for a bomb, Q to swap among 3 weapons. Clear 20 named waves, defeat a 3-phase boss every 5 waves, and chase a times-8 combo."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
